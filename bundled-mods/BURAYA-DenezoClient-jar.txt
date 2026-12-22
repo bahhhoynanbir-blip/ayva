@@ -1,0 +1,1 @@
+Buraya DenezoClient-*.jar (ör. DenezoClient-0.3.0.jar) dosyasini koy (DenezoClientMod projesinden derlenir). Adi DenezoClient- ile baslarsa launcher kilitli paket olarak kurar.
